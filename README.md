@@ -67,7 +67,7 @@ I like shipping fast, learning in public, and turning rough ideas into working d
 ## Blog
 
 - Articles: [blissman.hashnode.dev](https://blissman.hashnode.dev/)
-- Website: [alokgangwar.tech](https://alokgangwar.tech/)
+- Website: [alokgangwar.indevs.in](https://alokgangwar.indevs.in/)
 
 ## Connect
 
