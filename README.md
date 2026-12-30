@@ -11,6 +11,7 @@ I like shipping fast, learning in public, and turning rough ideas into working d
 
 ## Current Projects
 
+- [Boli](https://github.com/0xAlok/boli) - Offline multilingual dictation in Rust, with Linux push-to-talk, an Android prototype, and [reproducible speech recognition benchmarks](https://github.com/0xAlok/boli/blob/main/docs/conversational-benchmark-v1.md).
 - [ArchVizAI](https://github.com/0xAlok/ArchVizAI) - AI-assisted interior visualization.
 - [Spatia](https://github.com/0xAlok/Spatia) - Parametric 3D room configurator for architecture/interior workflows.
 - [Quiz-Agent](https://github.com/0xAlok/Quiz-Agent) - Autonomous LangGraph/LangChain agent that solves multi-step data quizzes.
